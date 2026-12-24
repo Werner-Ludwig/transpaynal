@@ -1,0 +1,4 @@
+# Publica somente a pasta site/. Não há etapa de build.
+[build]
+  publish = "site"
+  command = ""

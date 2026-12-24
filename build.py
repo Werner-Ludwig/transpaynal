@@ -90,4 +90,6 @@ initDB().then(()=>{$("#qf").onsubmit=e=>{e.preventDefault();trk($("#qc").value)}
 '''
 rep('</script>','</script>\n<script>\n'+js+site_js+'</script>')
 open(B+'transpaynal_site.html','w',encoding='utf-8').write(h)
+os.makedirs(B+'site',exist_ok=True)
+open(B+'site/index.html','w',encoding='utf-8').write(h)  # pasta publicada na internet
 print(len(h))

@@ -31,9 +31,11 @@ Na tela **Entrar** há contas de demonstração para cada perfil.
 | Caminho | Conteúdo |
 |---|---|
 | `transpaynal_site.html` | Site pronto, em um arquivo só (gerado) |
+| `site/index.html` | O mesmo site, na pasta que a Netlify publica (gerado) |
 | `src/base.html` | Página inicial e cadastro |
 | `src/*.js`, `src/app.css` | Painéis e regras de cada perfil |
 | `build.py` | Junta tudo e gera o `transpaynal_site.html` |
+| `netlify.toml` | Configuração da Netlify |
 | `assets/` | Logo em SVG |
 | `testes/` | Testes automáticos em navegador |
 
@@ -42,6 +44,10 @@ Edite os arquivos em `src/` e gere o site de novo:
 ```
 python3 build.py
 ```
+
+## Publicação
+
+A Netlify publica só a pasta `site/`, sem etapa de build. Depois de mudar algo em `src/`, rode `python3 build.py` e envie os arquivos gerados: a cada envio para a `main`, o site é atualizado.
 
 ## Testes
 
